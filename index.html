@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Michigan Sucks — Game Hub</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">Michigan Sucks</div>
+    <nav>
+      <a href="#games">Games</a>
+      <a href="#leaderboard">Leaderboard</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Play. Compete. Repeat.</h1>
+      <p>A modern game hub with embedded play and leaderboards.</p>
+      <a href="#games" class="cta">Start Playing</a>
+    </div>
+  </section>
+
+  <section id="games" class="container">
+    <h2>Featured Games</h2>
+    <div class="grid">
+      <div class="card"><h3>Retro Bowl</h3><iframe src="https://example.com/retro-bowl"></iframe></div>
+      <div class="card"><h3>Retro Bowl College</h3><iframe src="https://example.com/retro-bowl-college"></iframe></div>
+      <div class="card"><h3>Dune Dash</h3><iframe src="https://example.com/dune-dash"></iframe></div>
+      <div class="card"><h3>Clash Royale</h3><iframe src="https://example.com/clash-royale"></iframe></div>
+    </div>
+  </section>
+
+  <section id="leaderboard" class="container">
+    <h2>Leaderboard</h2>
+    <div class="board">
+      <table id="table">
+        <thead>
+          <tr><th>Rank</th><th>Player</th><th>Game</th><th>Score</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <form id="form">
+        <input placeholder="Name" id="name" required />
+        <select id="game">
+          <option>Retro Bowl</option>
+          <option>Retro Bowl College</option>
+          <option>Dune Dash</option>
+          <option>Clash Royale</option>
+        </select>
+        <input type="number" placeholder="Score" id="score" required />
+        <button>Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>michigansucks.com</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
